@@ -44,7 +44,7 @@ Use **Microsoft Excel** or another spreadsheet application that supports `.xlsx`
 ### Option 1 — Download the workbook
 
 1. Open the [repository](https://github.com/Sankethks27/Expense-Tracker).
-2. Select **`1765432751271-Expense-Tracker.xlsx`**.
+2. Select **`Expense-Tracker.xlsx`**.
 3. Download the file.
 4. Open it in Microsoft Excel or compatible software.
 5. Review the existing worksheet layout before entering or modifying your expense data.
@@ -90,26 +90,12 @@ Screenshots have not yet been added. To showcase the project, capture the releva
 
 *These are ideas for future improvements, not claims about currently implemented features.*
 
-## 🤝 Contributing
-
-Suggestions and improvements are welcome. You can open an issue or fork the repository and submit a pull request.
-
 ## 👤 Author
 
 **Sankethks27**  
 GitHub: [@Sankethks27](https://github.com/Sankethks27)
 
-## 📄 License
-
-No license file is currently included in the repository. Please contact the repository owner about reuse or redistribution permissions.
-
 ---
-
-<div align="center">
-
-**⭐ If you find this project useful, consider starring the repository!**
-
-</div>
 
 ## 📧 **Contact**
 
